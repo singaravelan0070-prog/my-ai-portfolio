@@ -8,11 +8,7 @@ Product teams receive large volumes of app-store reviews. Manually identifying r
 
 ## Demo video
 
-<video src="https://github.com/singaravelan0070-prog/my-ai-portfolio/raw/main/4_Mini%20Project/ReviewMiner_AI_Professional_Updated/ai55_app_review_feature_request_miner/App%20Review%20Feature-Request%20Miner-sample.vid%20%281%29.mov" controls muted width="100%">
-  Your browser cannot play this video.
-</video>
-
-If the player does not load, [open or download the demo video](./App%20Review%20Feature-Request%20Miner-sample.vid%20%281%29.mov).
+<!-- Drag your demo video (.mp4) into the GitHub editor on the next line; GitHub will insert a user-attachments link that plays in the README. -->
 
 A short screen recording of the app: CSV upload and validation, sentiment analysis, review mining, the prioritized backlog and the top-5 user stories.
 
