@@ -12,6 +12,12 @@ Product teams receive large volumes of app-store reviews. Manually identifying r
 
 A short screen recording of the app: CSV upload and validation, sentiment analysis, review mining, the prioritized backlog and the top-5 user stories.
 
+## Presentation
+
+📊 [View or download the project presentation (.pptx)](./App%20Review%20Feature-Request%20Miner.pptx)
+
+A 6-slide deck covering the problem, workflow, design choices, demo results, and learnings.
+
 ## Dataset
 
 `data/app_reviews.csv` contains 180 synthetic sample reviews. It includes the required columns:
@@ -133,6 +139,7 @@ ai55-app-review-feature-request-miner/
 ├── .env.example
 ├── .gitignore
 ├── test-log.md
+├── App Review Feature-Request Miner.pptx   # presentation
 ├── App Review Feature-Request Miner-sample.vid (1).mov   # demo video
 ├── data/
 │   └── app_reviews.csv
