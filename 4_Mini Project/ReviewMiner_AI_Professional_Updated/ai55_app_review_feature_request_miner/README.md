@@ -6,6 +6,12 @@ A Streamlit application that analyzes app-store reviews with the Groq API, class
 
 Product teams receive large volumes of app-store reviews. Manually identifying repeated bugs and feature requests is slow. This project turns reviews into categorized feedback and a backlog ranked by the number of distinct reviews assigned to each item.
 
+## Demo video
+
+▶️ [Watch the app demo (.mov)](./App%20Review%20Feature-Request%20Miner-sample.vid%20%281%29.mov)
+
+A short screen recording of the app: CSV upload and validation, sentiment analysis, review mining, the prioritized backlog and the top-5 user stories. If the link opens GitHub's file page instead of playing, click **Download** to watch it.
+
 ## Dataset
 
 `data/app_reviews.csv` contains 180 synthetic sample reviews. It includes the required columns:
@@ -127,6 +133,7 @@ ai55-app-review-feature-request-miner/
 ├── .env.example
 ├── .gitignore
 ├── test-log.md
+├── App Review Feature-Request Miner-sample.vid (1).mov   # demo video
 ├── data/
 │   └── app_reviews.csv
 ├── prompts/
